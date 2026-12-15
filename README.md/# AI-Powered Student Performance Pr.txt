@@ -1,0 +1,65 @@
+# AI-Powered Student Performance Prediction System
+
+Predicts whether a secondary-school student will pass (final grade >= 10/20) and produces a report of students who need support.
+
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+
+## Problem
+Schools often notice struggling students too late. This project uses academic and background data to flag at-risk students early, with a reason for each flag.
+
+## Dataset
+UCI Student Performance (Math course, `student-mat.csv`), Portuguese secondary schools.
+Cortez, P. (2008). Student Performance [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5TG7T
+
+Download: https://archive.ics.uci.edu/dataset/320 (unzip `student.zip`, copy `student-mat.csv` into `data/`).
+`data/student-mat-sample.csv` is **synthetic practice data**, not the real dataset.
+
+## Project structure
+```
+student-performance-prediction/
+├── data/
+│   └── student-mat-sample.csv     # put real student-mat.csv here
+├── notebooks/
+│   └── student_performance.ipynb  # step-by-step notebook
+├── src/
+│   └── main.py                    # full pipeline as one script
+├── figures/                       # charts are saved here
+├── reports/                       # students_needing_support.csv is saved here
+├── models/                        # trained model is saved here
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## How to run
+```powershell
+python -m pip install -r requirements.txt
+python src/main.py                              # uses data/student-mat.csv if present, else the sample
+python src/main.py --data data/student-mat.csv  # or choose the file explicitly
+```
+Or open `notebooks/student_performance.ipynb` in VS Code / Jupyter and run the cells in order.
+
+## Method
+1. **Clean:** remove duplicates, fill missing values, encode yes/no columns, cap absences at the 95th percentile.
+2. **Target:** Pass (G3 >= 10) or At-Risk.
+3. **Explore:** 5 charts (grade distribution, study time, absences, past failures, correlation heatmap).
+4. **Model:** Logistic Regression and Random Forest, 80/20 stratified split.
+5. **Evaluate:** accuracy, precision, recall, confusion matrix, feature importance. Recall on the At-Risk class is the key metric.
+6. **Report:** 5-fold out-of-fold predictions for every student, with a support reason (high absences, past failures, low previous grade, low study time).
+7. **Early-warning variant:** same model without G1/G2, since those grades are strongly tied to the final grade.
+
+## Results
+Fill these in from YOUR run on the real dataset:
+
+| Model | Accuracy | At-Risk recall |
+|---|---|---|
+| Logistic Regression | _ | _ |
+| Random Forest | _ | _ |
+| Random Forest without G1/G2 | _ | _ |
+
+Top features: _ (see `figures/06_feature_importance.png`)
+
+## Limitations and future work
+- Small dataset (395 students), one subject, two schools.
+- G1/G2 make the full model look very accurate; the early-warning version is the more realistic use.
+- Next: cross-validation tuning, a Power BI or Streamlit dashboard, more data.

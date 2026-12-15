@@ -1,0 +1,110 @@
+Student_ID,G1,G2,G3,absences,failures,studytime,Pass_Probability,Prediction,Support_Reason
+150,7,8,9,0.0,1,1,0.045,At-Risk,"Past failures, Low previous grade, Low study time"
+375,5,4,0,5.0,1,1,0.045,At-Risk,"Past failures, Low previous grade, Low study time"
+189,8,7,7,3.0,0,1,0.05,At-Risk,"Low previous grade, Low study time"
+127,9,7,7,0.0,1,1,0.05,At-Risk,"Past failures, Low previous grade, Low study time"
+187,6,6,5,8.0,3,3,0.055,At-Risk,"Past failures, Low previous grade"
+48,6,4,3,0.0,1,2,0.055,At-Risk,"Past failures, Low previous grade"
+316,8,6,6,6.0,2,2,0.055,At-Risk,"Past failures, Low previous grade"
+16,5,1,3,0.0,3,1,0.055,At-Risk,"Past failures, Low previous grade, Low study time"
+117,6,6,7,0.0,0,1,0.06,At-Risk,"Low previous grade, Low study time"
+360,5,7,9,2.0,3,1,0.06,At-Risk,"Past failures, Low previous grade, Low study time"
+178,8,8,10,9.0,0,2,0.06,At-Risk,Low previous grade
+205,5,2,4,3.0,3,2,0.06,At-Risk,"Past failures, Low previous grade"
+105,6,6,7,10.0,0,1,0.065,At-Risk,"Low previous grade, Low study time"
+181,7,7,6,6.0,0,1,0.065,At-Risk,"Low previous grade, Low study time"
+173,7,8,0,10.0,0,1,0.07,At-Risk,"Low previous grade, Low study time"
+190,5,6,0,10.0,0,1,0.07,At-Risk,"Low previous grade, Low study time"
+264,7,6,6,6.0,0,1,0.07,At-Risk,"Low previous grade, Low study time"
+217,5,6,0,1.0,3,2,0.075,At-Risk,"Past failures, Low previous grade"
+243,6,5,7,0.0,0,1,0.075,At-Risk,"Low previous grade, Low study time"
+357,7,7,0,0.0,0,1,0.08,At-Risk,"Low previous grade, Low study time"
+111,8,8,9,0.0,1,2,0.085,At-Risk,"Past failures, Low previous grade"
+43,9,8,7,6.0,1,2,0.09,At-Risk,"Past failures, Low previous grade"
+112,9,7,8,3.0,0,1,0.09,At-Risk,"Low previous grade, Low study time"
+58,6,7,8,2.0,0,2,0.095,At-Risk,Low previous grade
+258,6,7,8,0.0,1,2,0.095,At-Risk,"Past failures, Low previous grade"
+352,7,6,7,6.0,0,1,0.095,At-Risk,"Low previous grade, Low study time"
+10,5,3,3,0.0,3,3,0.095,At-Risk,"Past failures, Low previous grade"
+176,9,8,8,4.0,1,1,0.095,At-Risk,"Past failures, Low previous grade, Low study time"
+163,7,8,8,0.0,1,1,0.1,At-Risk,"Past failures, Low previous grade, Low study time"
+185,9,7,7,10.0,0,1,0.1,At-Risk,"Low previous grade, Low study time"
+91,6,6,5,6.0,0,1,0.1,At-Risk,"Low previous grade, Low study time"
+149,8,8,6,3.0,0,1,0.105,At-Risk,"Low previous grade, Low study time"
+125,8,7,9,2.0,0,2,0.105,At-Risk,Low previous grade
+2,8,7,7,0.0,0,1,0.11,At-Risk,"Low previous grade, Low study time"
+166,8,8,10,12.599999999999909,0,2,0.115,At-Risk,"High absences, Low previous grade"
+215,7,7,10,9.0,0,3,0.12,At-Risk,Low previous grade
+320,9,8,7,0.0,3,2,0.12,At-Risk,"Past failures, Low previous grade"
+233,5,3,5,0.0,2,3,0.125,At-Risk,"Past failures, Low previous grade"
+288,3,0,0,0.0,0,1,0.125,At-Risk,"Low previous grade, Low study time"
+265,8,7,8,4.0,0,2,0.125,At-Risk,Low previous grade
+340,9,7,8,4.0,0,1,0.125,At-Risk,"Low previous grade, Low study time"
+50,8,8,10,0.0,0,3,0.13,At-Risk,Low previous grade
+107,7,7,8,0.0,0,2,0.13,At-Risk,Low previous grade
+234,6,8,7,6.0,0,2,0.135,At-Risk,Low previous grade
+182,9,7,9,0.0,3,3,0.135,At-Risk,"Past failures, Low previous grade"
+159,7,6,6,12.0,1,2,0.135,At-Risk,"High absences, Past failures, Low previous grade"
+106,8,7,9,0.0,0,2,0.14,At-Risk,Low previous grade
+219,7,7,8,0.0,3,3,0.14,At-Risk,"Past failures, Low previous grade"
+144,5,4,2,6.0,0,2,0.145,At-Risk,Low previous grade
+171,9,8,10,6.0,0,4,0.145,At-Risk,Low previous grade
+41,6,6,9,8.0,0,1,0.155,At-Risk,"Low previous grade, Low study time"
+251,9,9,9,0.0,3,1,0.16,At-Risk,"Past failures, Low previous grade, Low study time"
+30,9,8,9,5.0,2,2,0.16,At-Risk,"Past failures, Low previous grade"
+218,9,9,7,0.0,3,2,0.16,At-Risk,"Past failures, Low previous grade"
+81,9,9,11,5.0,0,2,0.165,At-Risk,Low previous grade
+192,9,8,8,12.599999999999909,0,3,0.17,At-Risk,"High absences, Low previous grade"
+252,9,8,7,4.0,0,1,0.17,At-Risk,"Low previous grade, Low study time"
+380,8,8,6,6.0,3,4,0.175,At-Risk,"Past failures, Low previous grade"
+39,10,9,9,8.0,1,1,0.18,At-Risk,"Past failures, Low previous grade, Low study time"
+167,9,8,7,9.0,1,2,0.185,At-Risk,"Past failures, Low previous grade"
+55,9,9,9,12.599999999999909,3,2,0.19,At-Risk,"High absences, Past failures, Low previous grade"
+225,8,7,7,6.0,0,2,0.19,At-Risk,Low previous grade
+47,8,6,7,6.0,0,1,0.195,At-Risk,"Low previous grade, Low study time"
+46,10,7,9,10.0,3,2,0.2,At-Risk,"Past failures, Low previous grade"
+390,8,7,5,0.0,0,3,0.205,At-Risk,Low previous grade
+256,10,9,8,10.0,1,2,0.215,At-Risk,"Past failures, Low previous grade"
+145,10,8,8,0.0,1,4,0.215,At-Risk,"Past failures, Low previous grade"
+231,10,9,0,5.0,2,2,0.22,At-Risk,"Past failures, Low previous grade"
+336,10,8,7,10.0,1,1,0.22,At-Risk,"Past failures, Low previous grade, Low study time"
+104,8,7,7,12.599999999999909,0,2,0.225,At-Risk,"High absences, Low previous grade"
+25,9,9,9,8.0,1,4,0.23,At-Risk,"Past failures, Low previous grade"
+315,9,9,8,3.0,1,1,0.235,At-Risk,"Past failures, Low previous grade, Low study time"
+200,9,7,8,10.0,0,3,0.25,At-Risk,Low previous grade
+19,8,8,7,4.0,0,1,0.25,At-Risk,"Low previous grade, Low study time"
+291,9,9,9,2.0,1,4,0.255,At-Risk,"Past failures, Low previous grade"
+5,9,9,0,1.0,0,2,0.255,At-Risk,Low previous grade
+28,7,6,5,12.599999999999909,0,2,0.265,At-Risk,"High absences, Low previous grade"
+177,9,9,7,6.0,1,2,0.265,At-Risk,"Past failures, Low previous grade"
+362,9,9,0,2.0,0,2,0.275,At-Risk,Low previous grade
+267,9,9,0,10.0,1,2,0.295,At-Risk,"Past failures, Low previous grade"
+341,9,9,10,4.0,0,1,0.305,At-Risk,"Low previous grade, Low study time"
+376,8,8,8,12.599999999999909,0,2,0.305,At-Risk,"High absences, Low previous grade"
+202,9,9,9,9.0,0,2,0.31,At-Risk,Low previous grade
+8,9,8,9,10.0,0,3,0.315,At-Risk,Low previous grade
+92,10,9,11,12.599999999999909,0,1,0.325,At-Risk,"High absences, Low previous grade, Low study time"
+353,10,10,10,0.0,3,2,0.33,At-Risk,Past failures
+372,8,6,7,8.0,0,2,0.34,At-Risk,Low previous grade
+124,10,9,9,8.0,0,1,0.34,At-Risk,"Low previous grade, Low study time"
+363,11,9,9,6.0,1,1,0.34,At-Risk,"Past failures, Low previous grade, Low study time"
+260,10,9,10,12.599999999999909,1,2,0.345,At-Risk,"High absences, Past failures, Low previous grade"
+322,9,8,6,0.0,0,2,0.345,At-Risk,Low previous grade
+270,8,8,9,3.0,0,2,0.35,At-Risk,Low previous grade
+377,9,9,9,9.0,0,2,0.35,At-Risk,Low previous grade
+108,10,9,11,4.0,0,1,0.355,At-Risk,"Low previous grade, Low study time"
+338,10,9,10,1.0,0,1,0.36,At-Risk,"Low previous grade, Low study time"
+302,10,8,9,0.0,0,1,0.38,At-Risk,"Low previous grade, Low study time"
+67,8,9,10,8.0,0,1,0.4,At-Risk,"Low previous grade, Low study time"
+332,8,9,9,9.0,0,1,0.41,At-Risk,"Low previous grade, Low study time"
+383,8,9,8,12.599999999999909,0,1,0.43,At-Risk,"High absences, Low previous grade, Low study time"
+309,9,9,9,0.0,0,4,0.44,At-Risk,Low previous grade
+359,11,9,11,9.0,0,3,0.45,At-Risk,Low previous grade
+82,8,10,12,12.0,0,1,0.455,At-Risk,"High absences, Low study time"
+371,11,9,9,6.0,0,1,0.455,At-Risk,"Low previous grade, Low study time"
+323,10,9,9,5.0,0,1,0.46,At-Risk,"Low previous grade, Low study time"
+22,11,10,10,3.0,0,2,0.465,At-Risk,General risk
+228,11,9,9,12.599999999999909,0,3,0.48,At-Risk,"High absences, Low previous grade"
+113,10,9,8,1.0,0,1,0.485,At-Risk,"Low previous grade, Low study time"
+33,9,10,10,4.0,0,1,0.49,At-Risk,Low study time
+93,10,9,10,0.0,0,1,0.495,At-Risk,"Low previous grade, Low study time"

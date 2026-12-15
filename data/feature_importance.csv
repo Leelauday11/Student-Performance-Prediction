@@ -1,0 +1,14 @@
+Feature,Importance
+G2,0.4002
+G1,0.2322
+absences,0.0577
+health,0.0489
+failures,0.0473
+goout,0.0427
+Medu,0.0393
+Fedu,0.0378
+studytime,0.0375
+famsup,0.0186
+higher,0.0145
+internet,0.0117
+schoolsup,0.0117
